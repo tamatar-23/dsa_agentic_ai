@@ -73,7 +73,7 @@ The agent is specialized in various core DSA topics including:
 
 ### Running the Web Interface
 To start the interactive chat dashboard, run:
-streamlit run capstone_streamlit.py
+python -m streamlit run capstone_streamlit.py
 
 ### Running the Notebook
 For detailed experimentation and evaluation results, refer to the provided Jupyter notebook:
