@@ -1,0 +1,13 @@
+langgraph
+langchain-groq
+langchain-core
+chromadb
+sentence-transformers
+ragas
+python-dotenv
+streamlit
+pandas
+huggingface-hub
+torch
+transformers
+numpy
